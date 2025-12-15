@@ -1,7 +1,13 @@
 <?php
 include('connection.php');
+include('oops.php');
 
-function saveData($name,$address,$email,$phone,$file_name){
+function saveData(Employee $emp){
+    $name=$emp->getName();
+    $address=$emp->getAddress();
+    $email=$emp->getEmail();
+    $phone=$emp->getPhone();
+    $file_name=$emp->getFile();
 $conxn=connect();
 $query="insert into tbl_user(name,address,email,phone,profile) values('$name','$address','$email','$phone','$file_name')";
  $res=mysqli_query($conxn,$query);

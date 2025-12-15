@@ -11,16 +11,25 @@ include("oops.php");
 
 // $obj->displayInfo();
 
-// $objSecond=new Second(1);
+$objSecond=new Second(1);
 // $objSecond->updateCount(50);
 // $objSecond->countDisplay();
-// $objSecond->
+$objSecond->testing();
+$objSecond->displayInfo();
+// $objSecond->details
+Second::$details = "xd,jvn sdkjfv";
 
 
-echo StatsTest::$address;
+
+// echo StatsTest::$address;
 // singleone design pattern 
-StatsTest::returnFirst()->displayInfo();
-echo StatsTest::returnFirst()->address;
+// StatsTest::returnFirst()->displayInfo();
+// echo StatsTest::returnFirst()->address;
+///scope resolution operator (::)
+// StatsTest::printAddress();
+
+// $emp=new Employee() ;
+
 
 
 ?>
