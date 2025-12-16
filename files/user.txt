@@ -1,0 +1,25 @@
+{
+            "name": "Rutu Adhikari",
+            "address": "Kalanki",
+            "email": "aritu4494@gmail.com",
+            "phone": "9808141516",
+            "fileName": "251216113939bagmati1.jfif"
+        },,{
+            "name": "Rutu Adhikari",
+            "address": "Kalanki",
+            "email": "aritu4494@gmail.com",
+            "phone": "9808141516",
+            "fileName": "251216113944darbar3.jfif"
+        },,{
+            "name": "Rutu Adhikari",
+            "address": "Kalanki",
+            "email": "aritu4494@gmail.com",
+            "phone": "9808141516",
+            "fileName": "251216113950bagmati2.jfif"
+        },,{
+            "name": "Rutu Adhikari",
+            "address": "Kalanki",
+            "email": "aritu4494@gmail.com",
+            "phone": "9808141516",
+            "fileName": "251216114120darbar3.jfif"
+        },,

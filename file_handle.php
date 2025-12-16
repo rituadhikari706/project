@@ -16,23 +16,23 @@ $data=array(
     array("brand"=>"Ford", "model"=>"Mustang", "year"=>1964),   
 ) ;
 
-foreach ($data as  $value) {
-   echo $value['brand'].' '.$value['model'].' '.$value['year'].'<br>';
-}
+// foreach ($data as  $value) {
+//    echo $value['brand'].' '.$value['model'].' '.$value['year'].'<br>';
+// }
     
 
-    // $file = fopen($location.'json.txt','a+');
-    // fwrite($file,$text);
-    // $data='';
-    // rewind($file);
-    // while(!feof($file)) {
-    //     $data.=fgets($file);
-    // }
+    $file = fopen($location.'json.txt','a+');
+    fwrite($file,$text);
+    $data='';
+    rewind($file);
+    while(!feof($file)) {
+        $data.=fgets($file);
+    }
 
-    // echo'<pre>';
-    // print_r($data);
+    echo'<pre>';
+    print_r($data);
     
-    // echo'</pre>';
+    echo'</pre>';
 } catch (\Throwable $th) {
     echo $th->getMessage().'';
 }

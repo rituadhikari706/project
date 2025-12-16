@@ -1,6 +1,7 @@
 <?php
 
-include('../functions.php');
+// include('../functions.php');
+include('../IUCD.php');
 // include('../oops.php');
 $name=$_POST['name'];
 $address=$_POST['address'];
@@ -23,13 +24,16 @@ $emp->setFile($file_name);
 // echo $name.' '.$address.' '.$email.' '.$phone;
   if($name!='' && $address!=''&& $email!=''&& $phone!=''){
   
-   $affrows=saveData($emp);
+   // $affrows=saveData($emp);
+   $objIucd=new IUCD();
+  $affrows=$objIucd->saveDataInFile($emp);
+   // $affrows=saveDataInFile($emp);
   if($affrows>0){  
    move_uploaded_file($tmp_name,'../uploads/'.$file_name);
    header('location:../index.php?result=success');
   }
   else{
-     header('location:../index.php?result=failed');
+     header('location:../index.php?result='.$affrows);
   }
 }
 else{

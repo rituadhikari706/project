@@ -55,11 +55,13 @@
 </form>
 
 
-<?php
-include('functions.php');
-$data=getData();
-
-?>
+        <?php
+        // include('functions.php');
+        include('IUCD.php');
+        $obj=new IUCD();        
+        $data=$obj->getDataFromFile('files/user.txt');
+       print_r($data)
+        ?>
 
 
     </div>
@@ -82,18 +84,18 @@ $data=getData();
 
             <tbody>
                 <?php
-                $index=1;
+                $index=0;
 
                 foreach($data as $value) {?>
                 <tr>
                     <td> <?php echo $index ?></td>
-                    <td> <a href="uploads/<?php echo $value['profile'] ?>" target="_blank"><img src="uploads/<?php echo $value['profile'] ?>" alt=""/></a> </td>
+                    <td> <a href="uploads/<?php echo $value['fileName'] ?>" target="_blank"><img src="uploads/<?php echo $value['fileName'] ?>" alt=""/></a> </td>
                     <td> <?php echo $value['name'] ?></td>
                     <td><?php echo $value['address'] ?></td>
                     <td><?php echo $value['email'] ?></td>
                     <td><?php echo $value['phone'] ?></td>
                    <td>
-                    edit | <a href="process/process_delete.php?id=<?php echo $value['id'] ?>&profile=<?php echo $value['profile'] ?>">Delete</a>
+                    edit | <a href="process/process_delete.php?id=<?php echo $index ?>&profile=<?php echo $value['fileName'] ?>">Delete</a>
                    </td>
                 </tr>
                  <?php
@@ -104,5 +106,13 @@ $data=getData();
          <?php } ?>
     </div>
 </body>
+
+<script>
+    fetch('http://localhost/project/process/json.php')
+            .then(res=>res.json())            
+            .then(function(json){
+             console.log(json);
+            })
+</script>
 </html>
 
